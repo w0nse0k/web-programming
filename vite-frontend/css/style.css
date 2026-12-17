@@ -1,0 +1,96 @@
+@import "https://fonts.googleapis.com/css2?family=Nanum+Gothic+Coding&display=swap";
+* {
+  box-sizing: border-box;
+  padding: 0.1rem 0;
+  margin: 0;
+  font-family: "Nanum Gothic Coding";
+}
+body {
+  background-color: lightgray;
+}
+#main {
+  padding: 0 0.5rem 1rem;
+}
+input,
+button {
+  padding: 0.1rem;
+}
+
+/* list */
+ul {
+  list-style-type: none;
+}
+ul.info {
+  border-top: 1px solid gray;
+}
+ul.info li {
+  border-bottom: 1px solid gray;
+  padding: 0.2rem;
+}
+ul.top-nav {
+  border-bottom: 1px solid gray;
+}
+ul.top-nav li {
+  display: inline-block;
+  padding: 0.2rem 0 0.2rem 0.5rem;
+}
+
+/* heading */
+h3 {
+  padding: 0.5rem 0;
+}
+
+/* table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  border-top: 1px solid gray;
+}
+tr {
+  border-bottom: 1px solid gray;
+}
+
+/* align */
+.text-align-right {
+  text-align: right;
+}
+.text-align-center {
+  text-align: center;
+}
+.text-align-justify {
+  text-align: justify;
+}
+.pre-line {
+  white-space: pre-line;
+}
+
+/* size */
+.w-100px {
+  width: 100px;
+}
+.w-100 {
+  width: 100%;
+}
+.w-max-100 {
+  max-width: 100%;
+}
+.h-10rem {
+  height: 10rem;
+}
+
+/* link */
+a:link {
+  text-decoration: none;
+}
+
+/* font & color */
+.bold {
+  font-weight: bold;
+}
+.title {
+  background-color: darkgreen;
+  color: white;
+}
+.warning {
+  color: orangered;
+}
