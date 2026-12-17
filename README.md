@@ -1,5 +1,5 @@
-### Web Programming
+# Web Programming
 ## JavaScript
 ## TypeScript
 ## Hono
-## Vanilla Typscript
+## Vite (Vanilla Typscript)
